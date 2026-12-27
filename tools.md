@@ -3,3 +3,8 @@
 يقترح إعدادات لمشروعك
 
 /plugin install claude-code-setup@claude-plugins-official
+## Claude-Mem
+ذاكرة لـ Claude Code
+
+/plugin marketplace add thedotmack/claude-mem
+/plugin install claude-mem

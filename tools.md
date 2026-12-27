@@ -16,3 +16,7 @@ https://github.com/Panniantong/Agent-Reach
 يجمع موديلات ذكاء اصطناعي مجانية
 
 https://github.com/tashfeenahmed/freellmapi
+## Strix
+يفحص ثغرات موقعي أنا بس
+
+https://github.com/usestrix/strix

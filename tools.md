@@ -189,3 +189,9 @@ https://github.com/digitalsamba/claude-code-video-toolkit
 رد آلي وجدولة لانستقرام، فيها خطة مجانية
 
 https://shatla.io/ar
+## توفير رصيد Claude (عربي)
+دليل 8 أشياء تحرق رصيدك
+https://drive.google.com/file/d/1Otz0CPwyXWSu-4Tp-FyF4b2-0886uwHq/view
+
+طلب ملف التسليم (إذا طالت المحادثة)
+https://drive.google.com/file/d/1ss6_5cxgllHh5aNnRTfi9cb2zMLVIBsV/view

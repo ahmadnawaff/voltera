@@ -170,3 +170,18 @@ https://github.com/TauricResearch/TradingAgents
 https://github.com/nexu-io/openmotion
 
 برومبت: سو لي فيديو إطلاق لمشروعي. خذ من الفيديو المرجعي توقيت المشاهد والانتقالات، واستخدم شعاري وألواني ولقطاتي. ورني مخطط المشاهد قبل التوليد.
+## مهارات المونتاج (لابتوب)
+1. FFmpeg Skill: قص ودمج وكتابة، ابدأ بها
+https://github.com/kajisho5/ffmpeg-skill
+
+2. Embedded Captions: كتابة على الفيديو
+https://skills.sh/heygen-com/hyperframes/embedded-captions
+
+3. Talking Head Recut: بطاقات فوق المقطع
+https://skills.sh/heygen-com/hyperframes/talking-head-recut
+
+4. Herk Edit Kit: مونتاج ريلز
+https://github.com/nateherkai/herk-edit-kit
+
+5. Video Toolkit: فيديو كامل، ممكن بفلوس
+https://github.com/digitalsamba/claude-code-video-toolkit

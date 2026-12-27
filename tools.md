@@ -2,21 +2,135 @@
 ## Claude Code Setup
 يقترح إعدادات لمشروعك
 
+```text
 /plugin install claude-code-setup@claude-plugins-official
+```
+
 ## Claude-Mem
 ذاكرة لـ Claude Code
 
+```text
 /plugin marketplace add thedotmack/claude-mem
 /plugin install claude-mem
+```
+
 ## Agent Reach
 يخلي Claude Code يقرا يوتيوب وغيره
 
 https://github.com/Panniantong/Agent-Reach
+
+```text
+https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md
+```
+
 ## Free LLM API
 يجمع موديلات ذكاء اصطناعي مجانية
 
 https://github.com/tashfeenahmed/freellmapi
+
+```text
+curl -fsSL https://freellmapi.co/install.sh | bash
+```
+
 ## Strix
 يفحص ثغرات موقعي أنا بس
 
 https://github.com/usestrix/strix
+
+```text
+curl -sSL https://strix.ai/install | bash
+```
+
+# باقي الأدوات
+
+**مهارة** = ممكن تتركب من الجوال. **ربط** = تبي حساب في الخدمة. **لابتوب** = تبي كمبيوتر.
+
+محفوظة كروابط، وأغلبها ما انفحص. اسأل Claude قبل ما تركّب أي وحدة.
+
+## 🎨 تصميم
+
+- [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill): تصميم مواقع وتطبيقات (مهارة)
+- [Taste](https://github.com/Leonxlnx/taste-skill): تصميم مواقع بدون شكل الذكاء الاصطناعي (مهارة)
+- [Impeccable](https://github.com/pbakaus/impeccable): يراجع التصميم ويصلحه (مهارة)
+- [Archify](https://github.com/tt-a1i/archify): رسم مخططات الأنظمة (مهارة)
+- [Understand Anything](https://github.com/Lum1104/Understand-Anything): يشرح الأكواد بخريطة (لابتوب)
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design): مخططات مرتبة (مهارة)
+
+## 🔎 بحث
+
+- [Last 30 Days](https://github.com/mvanhorn/last30days-skill): وش قال الناس آخر 30 يوم (مهارة)
+- [Graphify](https://github.com/safishamsi/graphify): ملفاتك في خريطة تسألها (لابتوب)
+- [Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server): يسحب بيانات المواقع (ربط)
+- [Exa](https://github.com/exa-labs/exa-mcp-server): بحث في الويب (ربط)
+- [Context7](https://github.com/upstash/context7): شروحات برمجية محدثة (ربط)
+
+## 📁 ملفات وبرمجة
+
+- [Superpowers](https://github.com/obra/superpowers): يخطط ويختبر قبل البرمجة (لابتوب)
+- [Ponytail](https://github.com/DietrichGebert/ponytail): كود أقل بنفس النتيجة (لابتوب)
+- [Skills by Anthropic](https://github.com/anthropics/skills): ملفات Word وExcel وPDF وعروض (مهارة)
+- [Caveman](https://github.com/JuliusBrussee/caveman): ردود قصيرة توفر الاستخدام (مهارة)
+- [Google Workspace](https://github.com/taylorwilsdon/google_workspace_mcp): Gmail والتقويم وDrive (ربط)
+
+## 📈 الظهور في قوقل
+
+- [Claude SEO](https://github.com/AgriciDaniel/claude-seo): فحص الموقع لمحركات البحث (مهارة)
+- [Claude Blog](https://github.com/AgriciDaniel/claude-blog): كتابة مقالات (مهارة)
+- [GEO-SEO](https://github.com/zubair-trabzada/geo-seo-claude): الظهور في إجابات الذكاء الاصطناعي (مهارة)
+- [Open SEO](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills): متابعة الترتيب (ربط)
+- [Search Console MCP](https://github.com/AminForou/mcp-gsc): بيانات بحث قوقل لموقعك (ربط)
+- [DataForSEO](https://github.com/dataforseo/mcp-server-typescript): كلمات البحث والمنافسين (ربط)
+
+## 📣 تسويق
+
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills): تسويق وكتابة ونمو (مهارة)
+- [Humanizer](https://github.com/blader/humanizer): يخلي الكتابة طبيعية (مهارة)
+- [AI Marketing](https://github.com/zubair-trabzada/ai-marketing-claude): حملات واستراتيجية (مهارة)
+- [AI Marketing Skills](https://github.com/ericosiu/ai-marketing-skills): خطط وكالة تسويق (مهارة)
+- [Resend](https://github.com/resend/mcp-send-email): إرسال إيميلات (ربط)
+- [PostHog](https://github.com/PostHog/mcp): تحليل استخدام المواقع والتطبيقات (ربط)
+
+## 💰 إعلانات
+
+- [Claude Ads](https://github.com/AgriciDaniel/claude-ads): فحص حسابات الإعلانات (مهارة)
+- [Meta Ads MCP](https://github.com/pipeboard-co/meta-ads-mcp): إعلانات فيسبوك وانستا (ربط)
+- [Google Ads MCP](https://github.com/googleads/google-ads-mcp): إعلانات قوقل (ربط)
+- [Facebook Ads MCP](https://github.com/gomarble-ai/facebook-ads-mcp-server): تحليل حملات فيسبوك (ربط)
+- [Ads Audit](https://github.com/tapanshah/ads-audit-claude): تقييم حساب الإعلانات (مهارة)
+- [Google Analytics MCP](https://github.com/googleanalytics/google-analytics-mcp): زوار الموقع (ربط)
+
+## 🎬 سوشيال وفيديو
+
+- [SILMA TTS](https://github.com/SILMA-AI/silma-tts): صوت عربي مجاني (لابتوب)
+- [Social Media Skills](https://github.com/charlie947/social-media-skills): هوكات وبوستات وريلز، أغلبها للينكدإن (مهارة)
+- [HyperFrames](https://github.com/heygen-com/hyperframes): فيديو من HTML (لابتوب)
+- [Remotion](https://github.com/remotion-dev/remotion): فيديو موشن بالكود (لابتوب)
+- [Postiz](https://github.com/gitroomhq/postiz-app): جدولة النشر (ربط)
+- [Viral Content](https://github.com/vyralcontent/content-skills): هوكات وأفكار للريلز والتيك توك (مهارة)
+- [ElevenLabs](https://github.com/elevenlabs/elevenlabs-mcp): تعليق صوتي (ربط)
+
+## ⚙️ أتمتة
+
+- [n8n MCP](https://github.com/czlonkowski/n8n-mcp): بناء أتمتة في n8n (ربط)
+- [n8n Skills](https://github.com/czlonkowski/n8n-skills): أتمتة n8n مرتبة (مهارة)
+- [Composio](https://github.com/ComposioHQ/composio): ربط تطبيقات كثيرة (ربط)
+- [Browser Use](https://github.com/browser-use/browser-use): الذكاء يستخدم المواقع (لابتوب)
+- [Activepieces](https://github.com/activepieces/activepieces): أتمتة مفتوحة المصدر (لابتوب)
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp): فتح المواقع واختبارها (لابتوب)
+
+## 🚀 بيع ونمو
+
+- [Knowledge Work](https://github.com/anthropics/knowledge-work-plugins): إضافات للمبيعات والمالية والدعم (مهارة)
+- [Stripe](https://github.com/stripe/agent-toolkit): مدفوعات وفواتير (ربط)
+- [Hormozi Audit](https://github.com/viclaranja/hormozi-ai-skill): فحص المشروع (مهارة)
+- [Wondel Skills](https://github.com/wondelai/skills): كتب البيع والإقناع كخطوات (مهارة)
+- [Twenty](https://github.com/twentyhq/twenty): نظام متابعة عملاء (لابتوب)
+
+## 🧠 خبراء
+
+- [LLM Council](https://github.com/karpathy/llm-council): كذا ذكاء يتناقشون (لابتوب)
+- [Council Skill](https://github.com/aiwithremy/claude-skills-llm-council): 5 مستشارين لقرار واحد (مهارة)
+- [Hormozi Skills](https://github.com/alexsmedile/hormozi-skills): بناء العروض والهوكات (مهارة)
+- [Cold Outreach](https://github.com/rediumvex/hormozi-sales-cold-outreach-claude): رسائل البيع (مهارة)
+- [The Agency](https://github.com/msitarzewski/agency-agents): وكالة من مساعدين (لابتوب)
+- [100+ Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents): مساعد لكل مهمة (لابتوب)

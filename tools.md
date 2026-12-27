@@ -239,3 +239,10 @@ https://github.com/obsidianmd/obsidian-skills
 يراجع شكل التطبيقات والصفحات على قواعد آبل، ويسوي صفحات بأسلوبها. للتطبيقات والمواقع مو للفيديو. مجاني
 
 https://github.com/dickwu/apple-design-skill
+
+
+## 18 برومبت لصور الأكل والمنتجات (Eleviateach)
+برغر، قهوة، مشروبات، شوكولاتة، سوشي. الأفضل للمحلات رقم 3 ورقم 18: ترفع صورة المحل ويحولها لإعلان
+لا تستخدم أسماء البراندات اللي فيه (نسكافيه، ميلو)، حط اسم المحل
+
+https://drive.google.com/file/d/1Hb7Rve_u0B0tV9mgZ5Yint7iS2UqIR2T/view

@@ -257,3 +257,14 @@ https://drive.google.com/file/d/1Hb7Rve_u0B0tV9mgZ5Yint7iS2UqIR2T/view
 - فيديو بشخصية تتكلم: HeyGen بدل Synthesia https://heygen.com
 - تعلم: حساب https://instagram.com/saoudalajme بدل Coursera
 - الملف الأصلي: https://www.dropbox.com/scl/fi/7xwwlebah4p4ufywlvzc5/Free-AI-Tools-Guide.pdf?rlkey=6orw554z06rdontzqjuv9247a&dl=0
+
+
+## لوحة أرقام انستقرام (دليل IG Dashboard من saoudalajme)
+لوحة على الكمبيوتر تعرض المتابعين والمشاهدات وأفضل وقت للنشر، بالطريقة الرسمية من ميتا
+تحتاج: حساب انستقرام احترافي، حساب مجاني على developers.facebook.com، اشتراك Claude مدفوع، وكمبيوتر
+الدليل مكتوب للماك، ولابتوبي ويندوز، فلازم يتعدل
+
+الطلب مختصر:
+سو لي لوحة أرقام عربية لحسابي في انستقرام على ويندوز، بالطريقة الرسمية Instagram Graph API. فيها المتابعين والمشاهدات وأرقام كل ريل وأفضل وقت نشر بتوقيت السعودية. لا تطلب المفتاح في الشات، علمني أحفظه في Windows Credential Manager، ولا تستخدم أي طريقة غير رسمية
+
+مهم: المفتاح (Access Token) مثل كلمة السر. لا أصوره ولا أرسله ولا أحطه في هذا الملف

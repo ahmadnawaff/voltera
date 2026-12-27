@@ -199,3 +199,9 @@ https://drive.google.com/file/d/1ss6_5cxgllHh5aNnRTfi9cb2zMLVIBsV/view
 كيف أطلب المونتاج بالضبط، مع أمثلة
 
 https://drive.google.com/file/d/11qibHcfd7YjQCucNqyo5rg7MiVkMRBnW/view
+
+
+## ردود قصيرة ومرتبة (i-have-adhd)
+تخلي Claude يعطيك الجواب أول، وخطوات مرقمة، بدون كلام زايد. مجانية
+
+https://github.com/ayghri/i-have-adhd

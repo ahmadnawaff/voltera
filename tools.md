@@ -12,3 +12,7 @@
 يخلي Claude Code يقرا يوتيوب وغيره
 
 https://github.com/Panniantong/Agent-Reach
+## Free LLM API
+يجمع موديلات ذكاء اصطناعي مجانية
+
+https://github.com/tashfeenahmed/freellmapi

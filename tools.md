@@ -205,3 +205,9 @@ https://drive.google.com/file/d/11qibHcfd7YjQCucNqyo5rg7MiVkMRBnW/view
 تخلي Claude يعطيك الجواب أول، وخطوات مرقمة، بدون كلام زايد. مجانية
 
 https://github.com/ayghri/i-have-adhd
+
+
+## كاتب البرومبتات (prompt-master)
+تعطيه فكرتك بالعربي، ويكتب لك برومبت مضبوط لأي أداة ذكاء اصطناعي: صور، فيديو، مواقع. مجانية
+
+https://github.com/nidhinjs/prompt-master

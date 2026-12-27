@@ -152,3 +152,7 @@ curl -sSL https://strix.ai/install | bash
 18 موضوع: تسويق ومحتوى وصور
 
 https://app.notion.com/p/25e1e17c7e648074b499fcc50afdabc6
+## دليل Claude مع انستقرام (عربي)
+برومبتات: يتعلم أسلوبي، خطة أسبوع، تحليل الأرقام
+
+https://docs.google.com/document/d/1iPVzb2Q20H8FuPfjC6NF7SSEdVV7mn60TgBjQuDxwbU

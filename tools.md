@@ -256,3 +256,4 @@ https://drive.google.com/file/d/1Hb7Rve_u0B0tV9mgZ5Yint7iS2UqIR2T/view
 - صوت: Fish Audio بدل ElevenLabs https://fish.audio
 - فيديو بشخصية تتكلم: HeyGen بدل Synthesia https://heygen.com
 - تعلم: حساب https://instagram.com/saoudalajme بدل Coursera
+- الملف الأصلي: https://www.dropbox.com/scl/fi/7xwwlebah4p4ufywlvzc5/Free-AI-Tools-Guide.pdf?rlkey=6orw554z06rdontzqjuv9247a&dl=0

@@ -164,3 +164,9 @@ https://drive.google.com/file/d/1P3GVtBigpNrZr7VWCjDoXWTZKzbwp-Qu/view
 بحث وتحليل أسهم بالذكاء، للتعلم بس، يبي لابتوب ومفتاح
 
 https://github.com/TauricResearch/TradingAgents
+## OpenMotion
+يعيد فيديو مرجعي بشعاري وألواني. لابتوب، والتوليد ممكن بفلوس
+
+https://github.com/nexu-io/openmotion
+
+برومبت: سو لي فيديو إطلاق لمشروعي. خذ من الفيديو المرجعي توقيت المشاهد والانتقالات، واستخدم شعاري وألواني ولقطاتي. ورني مخطط المشاهد قبل التوليد.

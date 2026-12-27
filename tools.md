@@ -134,3 +134,14 @@ curl -sSL https://strix.ai/install | bash
 - [Cold Outreach](https://github.com/rediumvex/hormozi-sales-cold-outreach-claude): رسائل البيع (مهارة)
 - [The Agency](https://github.com/msitarzewski/agency-agents): وكالة من مساعدين (لابتوب)
 - [100+ Subagents](https://github.com/VoltAgent/awesome-claude-code-subagents): مساعد لكل مهمة (لابتوب)
+
+# ⚠️ انتبه
+
+- كود يبدأ بـ `/plugin`: تلصقه في برنامج Claude باللابتوب، تبويب **Code**
+- كود يبدأ بـ `curl` أو `npx`: تلصقه في Terminal باللابتوب
+- **Claude-Mem:** يعرض خدمة مدفوعة، لا تحط بطاقتك
+- **Agent Reach:** لا تدخل بحسابك الأساسي
+- **Strix:** لموقعك أنت بس، فحص مواقع غيرك بدون إذن مخالف للقانون
+- **مشاريع «Open Higgsfield»:** البرنامج مجاني، بس التوليد يحتاج مفتاح خدمة أو كمبيوتر قوي
+- **Habibi TTS:** لهجته السعودية ممنوعة للاستخدام التجاري
+- لا تكتب هنا كلمة مرور أو مفتاح أو رقم بطاقة، الملف عام

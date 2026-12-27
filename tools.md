@@ -156,3 +156,7 @@ https://app.notion.com/p/25e1e17c7e648074b499fcc50afdabc6
 برومبتات: يتعلم أسلوبي، خطة أسبوع، تحليل الأرقام
 
 https://docs.google.com/document/d/1iPVzb2Q20H8FuPfjC6NF7SSEdVV7mn60TgBjQuDxwbU
+## دليل إعلان متجر بستايل نون (عربي)
+خط أصفر يربط اللقطات، وفيه برومبت جاهز لخطة 6 لقطات
+
+https://drive.google.com/file/d/1P3GVtBigpNrZr7VWCjDoXWTZKzbwp-Qu/view

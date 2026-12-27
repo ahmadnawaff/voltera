@@ -246,3 +246,13 @@ https://github.com/dickwu/apple-design-skill
 لا تستخدم أسماء البراندات اللي فيه (نسكافيه، ميلو)، حط اسم المحل
 
 https://drive.google.com/file/d/1Hb7Rve_u0B0tV9mgZ5Yint7iS2UqIR2T/view
+
+
+## بدائل مجانية لأدوات الذكاء الاصطناعي (دليل saoudalajme)
+أغلبها رصيد مجاني محدود، مو مجاني كامل. ما جربناها إلا Google Flow
+
+- فيديو: Genspark بدل Higgsfield https://genspark.ai
+- صور: Google Flow بدل ChatGPT Images https://labs.google/flow
+- صوت: Fish Audio بدل ElevenLabs https://fish.audio
+- فيديو بشخصية تتكلم: HeyGen بدل Synthesia https://heygen.com
+- تعلم: حساب https://instagram.com/saoudalajme بدل Coursera

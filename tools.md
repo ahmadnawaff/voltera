@@ -211,3 +211,9 @@ https://github.com/ayghri/i-have-adhd
 تعطيه فكرتك بالعربي، ويكتب لك برومبت مضبوط لأي أداة ذكاء اصطناعي: صور، فيديو، مواقع. مجانية
 
 https://github.com/nidhinjs/prompt-master
+
+
+## منظف التصميم (unslop)
+يشيل شكل الذكاء الاصطناعي من المواقع والصفحات، ويرتبها. يدعم العربي. للمواقع مو للفيديو. مجانية
+
+https://github.com/heydamir/unslop

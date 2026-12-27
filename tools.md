@@ -8,3 +8,7 @@
 
 /plugin marketplace add thedotmack/claude-mem
 /plugin install claude-mem
+## Agent Reach
+يخلي Claude Code يقرا يوتيوب وغيره
+
+https://github.com/Panniantong/Agent-Reach

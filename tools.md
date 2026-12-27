@@ -160,3 +160,7 @@ https://docs.google.com/document/d/1iPVzb2Q20H8FuPfjC6NF7SSEdVV7mn60TgBjQuDxwbU
 خط أصفر يربط اللقطات، وفيه برومبت جاهز لخطة 6 لقطات
 
 https://drive.google.com/file/d/1P3GVtBigpNrZr7VWCjDoXWTZKzbwp-Qu/view
+## TradingAgents
+بحث وتحليل أسهم بالذكاء، للتعلم بس، يبي لابتوب ومفتاح
+
+https://github.com/TauricResearch/TradingAgents

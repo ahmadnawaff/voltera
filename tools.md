@@ -185,3 +185,7 @@ https://github.com/nateherkai/herk-edit-kit
 
 5. Video Toolkit: فيديو كامل، ممكن بفلوس
 https://github.com/digitalsamba/claude-code-video-toolkit
+## شتلة (خدمة)
+رد آلي وجدولة لانستقرام، فيها خطة مجانية
+
+https://shatla.io/ar

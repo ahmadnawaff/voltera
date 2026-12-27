@@ -233,3 +233,9 @@ https://github.com/OthmanAdi/planning-with-files
 لبرنامج الملاحظات Obsidian، تفيدك إذا كنت تستخدمه بس. مجانية
 
 https://github.com/obsidianmd/obsidian-skills
+
+
+## تصميم بأسلوب آبل (apple-design)
+يراجع شكل التطبيقات والصفحات على قواعد آبل، ويسوي صفحات بأسلوبها. للتطبيقات والمواقع مو للفيديو. مجاني
+
+https://github.com/dickwu/apple-design-skill

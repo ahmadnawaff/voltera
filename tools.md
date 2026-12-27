@@ -275,3 +275,12 @@ https://drive.google.com/file/d/1Hb7Rve_u0B0tV9mgZ5Yint7iS2UqIR2T/view
 يبي لابتوب. البرنامج مجاني، بس تشغيل المساعدين يستهلك اشتراك أو رصيد. للمشاريع الكبيرة
 
 https://github.com/paperclipai/paperclip
+
+
+## إعلان منتج عناية واقعي 15 ثانية (دليل zooz.dzn)
+طريقة إعلان مرطب شفايف: لقطة للعلبة، ثم قوام المرطب من قريب، ثم بطاقات، ثم العلبة مفتوحة، ثم لقطة ختام
+ينفع لمحلات العطور والتجميل. فيه برومبت عربي جاهز في صفحة 2
+الدليل يستخدم Higgsfield (بفلوس). بداله Google Flow المجاني
+أحط اسم منتج العميل، مو اسم لابيلو
+
+https://drive.google.com/file/d/15Ejsk5oxJHgO1DZaf4XTKOL-xwoaSDON/view

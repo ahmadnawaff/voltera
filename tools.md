@@ -217,3 +217,19 @@ https://github.com/nidhinjs/prompt-master
 يشيل شكل الذكاء الاصطناعي من المواقع والصفحات، ويرتبها. يدعم العربي. للمواقع مو للفيديو. مجانية
 
 https://github.com/heydamir/unslop
+
+
+## فيديو إطلاق لموقعك (brag)
+يسوي فيديو قصير يعرض موقعك أو مشروعك، مع موسيقى ونص للنشر. المهارة مجانية (موقعهم letsbrag.app خدمة، ما تحتاجه)
+
+https://github.com/latent-spaces/brag
+
+## مخطط المهام (planning-with-files)
+يحفظ خطة الشغل في ملفات عشان Claude ما ينسى. للبرمجة، وفيه نسخة عربية. مجاني
+
+https://github.com/OthmanAdi/planning-with-files
+
+## مهارات Obsidian (obsidian-skills)
+لبرنامج الملاحظات Obsidian، تفيدك إذا كنت تستخدمه بس. مجانية
+
+https://github.com/obsidianmd/obsidian-skills

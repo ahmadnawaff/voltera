@@ -284,3 +284,27 @@ https://github.com/paperclipai/paperclip
 أحط اسم منتج العميل، مو اسم لابيلو
 
 https://drive.google.com/file/d/15Ejsk5oxJHgO1DZaf4XTKOL-xwoaSDON/view
+
+
+## كلمات الفيديو الواقعي (من درس نوفا AI)
+كلمات أحطها في وصف الفيديو أو الصورة عشان تطلع واقعية. الدرس الأصلي عن لعبة باص، ويبي لابتوب واشتراك Claude مدفوع
+
+- Textures: ملمس حقيقي، زي سطح الكوكيز
+- Normal map: بروز وتشققات السطح (للألعاب والثري دي)
+- Roughness: وش يلمع ووش ما يلمع
+- HDRI: إضاءة من صورة سماء حقيقية (للألعاب والثري دي)
+- Soft shadows: ظل ناعم
+- Reflection: انعكاس على الطاولة أو الأرض
+- Particles: بخار ودخان وطحين
+- Volumetric light: خيوط ضوء تبان في البخار
+- Motion blur: ضبابية مع الحركة السريعة
+- Color grade: ألوان سينمائية
+
+جملة جاهزة للصق في آخر الوصف:
+
+```text
+Realistic textures, soft shadows, subtle reflections on the table, steam particles, volumetric light, natural motion blur, cinematic color grade.
+```
+
+الدرس: https://nova-ai-jo.github.io/turuq/waqii.html
+اللعبة: https://nova-ai-jo.github.io/turuq/bas/
